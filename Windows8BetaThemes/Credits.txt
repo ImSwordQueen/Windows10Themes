@@ -1,0 +1,8 @@
+Vaporvance - Base Aero10 theme (https://www.deviantart.com/vaporvance/art/Aero10-for-Windows-10-1903-22H2-909711949)
+
+ImSwordQueen - Modifications to the base theme (Made them for 21H2to7), ported the major 8 beta themes and adapted some of its resources to make them slightly more accurate on Windows 10.
+Rob55Rod- Used some of their theme resources to port the 7989 theme over to Windows 10. (https://www.deviantart.com/rob55rod/art/6-2-7989-Aero-ONLY-for-Windows-8-1-713056900)
+PainteR - Used some of their resources to remake certain SIB skins. (https://winaero.com/download-great-pack-of-windows-8-themes-by-painter/)
+Dulappy - For Aero Window Manager (https://github.com/Dulappy/aero-window-manager)
+
+Microsoft Corporation - Creators of the original Windows 8 themes and owner of the trademark "Windows".

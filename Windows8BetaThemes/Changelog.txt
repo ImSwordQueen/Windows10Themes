@@ -1,0 +1,40 @@
+1.0.3
+
+- Fixed shadows on 8102.
+- Fixed Go Toolbar on 8400.
+
+1.0.2
+
+- Added Language Switcher textures
+- Fixed 8400 Immersive Context Menus being broken
+
+1.0.1A
+
+- Fixed Inactive State titlebar buttons AWM Config using the incorrect values (Resulting in a broken animation)
+
+1.0.2
+
+- Added Glow to 7989's and 8056's Themes.
+- Fixed small close button button having the wrong texture on 7989 and 8056.
+- Fixed Aero Window Manager configs.
+- Fixed 404 links.
+
+1.0.1B
+
+- Fixed the Windows 8 Developer Preview SIB Skin having the taskband buttons not rounded.
+
+1.0.1A
+
+- Fixed 8400's top border inactive state.
+
+1.0.1
+
+- Fixed 7989's borders being inaccurate.
+- Fixed all themes bottom border being cut off.
+- Removed the bottom details patch from 7989-8102.
+- Removed "Get Genuine Windows" from system properties for 7989-8102.
+- Removed reflections from the preview images.
+
+1.0
+
+- Initial release.
