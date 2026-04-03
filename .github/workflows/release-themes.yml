@@ -1,0 +1,54 @@
+name: Release Themes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Get current date
+        id: date
+        run: echo "date=$(date +'%d-%m-%Y')" >> $GITHUB_OUTPUT
+
+      - name: Install zip
+        run: sudo apt-get install -y zip
+
+      - name: Create zips for each theme folder
+        run: |
+          mkdir -p releases
+          for dir in */; do
+            # Remove trailing slash
+            dir_name="${dir%/}"
+            # Skip dot directories
+            if [[ "$dir_name" == .* ]]; then
+              continue
+            fi
+            # Create zip
+            zip -r "releases/${dir_name}.zip" "$dir_name"
+            echo "Created ${dir_name}.zip"
+          done
+
+      - name: List created zips
+        run: ls -lh releases/
+
+      - name: Create and push tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git tag -a "${{ steps.date.outputs.date }}" -m "Themes release ${{ steps.date.outputs.date }}"
+          git push origin "${{ steps.date.outputs.date }}"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.date.outputs.date }}
+          name: Themes (${{ steps.date.outputs.date }})
+          files: releases/*.zip
+          fail_on_unmatched_files: false
