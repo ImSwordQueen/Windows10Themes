@@ -1,0 +1,13 @@
+Microsoft for original themes, wallpapers and sounds from Windows Vista and Windows 7
+
+Vaporvance for the original Vista theme port msstyles
+• https://www.deviantart.com/vaporvance
+
+OjasK for Control Panel Sidebar idea
+• https://github.com/ojask
+
+angelbruni for Command bar icons restoration
+• https://github.com/angelbruni
+
+Hiromoshi for the original LHB beta 1.3 theme for Windows Vista
+• https://www.deviantart.com/hiromoshi
