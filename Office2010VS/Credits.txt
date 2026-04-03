@@ -1,0 +1,6 @@
+Vaporvance - Base Aero10 theme (https://www.deviantart.com/vaporvance/art/Aero10-for-Windows-10-1903-22H2-909711949)
+
+ImSwordQueen - Modifications to the base theme (Made them for 21H2to7), ported the theme and done some QoL modifications to it.
+yacine29 - Original creator of the theme for Windows 7 (https://www.deviantart.com/yacine29/art/Office-2010-vs-RC-166068119)
+Double-Rainbow-Ei8ht - Originally ported the theme on Windows 8.1 (https://www.deviantart.com/double-rainbow-ei8ht/art/Office-2010-RC-8-1-1-Nov-6-14-440345603)
+Dulappy - For Aero Window Manager (https://github.com/Dulappy/aero-window-manager)

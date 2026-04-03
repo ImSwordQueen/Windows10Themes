@@ -1,0 +1,15 @@
+1.1.2
+
+- Added Glow
+- Added Language Switcher
+- Fixed AWM configs
+
+1.1.1
+
+- Fixed button texture being too large in certain scenarios.
+
+1.1
+
+- Fixed SIB skin having the show desktop button in the wrong size
+- Fixed User picture in the start menu not being in the correct placement like in the original theme
+- Replaced the Preview Pane texture.
