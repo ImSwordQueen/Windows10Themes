@@ -1,0 +1,9 @@
+1.0.2
+
+- Added Language Switcher
+- Fixed AWM Config
+
+1.0.1
+
+- Fixed grippers in the taskbar.
+- Fixed Selection/hot selections for explorer and desktop.

@@ -1,0 +1,7 @@
+Vaporvance - Base Aero10 theme (https://www.deviantart.com/vaporvance/art/Aero10-for-Windows-10-1903-22H2-909711949)
+
+ImSwordQueen - Modifications to the base theme (Made them for 21H2to7) and porting of the the theme
+aymenGH99 - Original creator of the theme for Windows 7 (https://www.deviantart.com/aymengh99/art/Windows-aero-8-325247497)
+AlexandrePh - Original creator of the Windows 8 Aero - mockup (https://www.deviantart.com/alexandreph/art/Windows-8-Aero-mockup-259958807)
+fediaFedia (From the original Windows 7 theme) - Some of the UI elements are taken from "Windows 8 VS for Win7" (https://www.deviantart.com/fediafedia/art/Windows-8-VS-for-Win7-258514188)
+Dulappy - For Aero Window Manager (https://github.com/Dulappy/aero-window-manager)
